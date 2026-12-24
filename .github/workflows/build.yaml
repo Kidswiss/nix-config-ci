@@ -38,7 +38,7 @@ jobs:
           - os: macos-latest
             targets: .#darwinConfigurations.nixbook.system .#darwinConfigurations.vshnbook.system
           - os: ubuntu-24.04-arm
-            targets: .#homeConfigurations.vscode.activationPackage
+            targets: .#homeConfigurations.vscode-aarch64.activationPackage
           - os: ubuntu-latest
             targets: .#nixosConfigurations.t2.config.system.build.toplevel .#homeConfigurations.kid.activationPackage
     runs-on: ${{ matrix.os }}
